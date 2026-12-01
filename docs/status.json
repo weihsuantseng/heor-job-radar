@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "sources": [
   {
    "company": "Merck",
    "type": "workday",
    "ok": true,
-   "found": 531,
+   "found": 497,
    "matched": 0,
    "error": ""
   },
@@ -13,47 +13,47 @@
    "company": "Pfizer",
    "type": "workday",
    "ok": true,
-   "found": 337,
+   "found": 330,
    "matched": 0,
    "error": ""
   },
   {
    "company": "Johnson & Johnson",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 630,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Bristol Myers Squibb",
    "type": "workday",
    "ok": true,
-   "found": 559,
+   "found": 511,
    "matched": 0,
    "error": ""
   },
   {
    "company": "Gilead",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 394,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Amgen",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 796,
+   "matched": 3,
+   "error": ""
   },
   {
    "company": "Novartis",
    "type": "workday",
    "ok": true,
-   "found": 677,
+   "found": 673,
    "matched": 0,
    "error": ""
   },
@@ -61,15 +61,15 @@
    "company": "AstraZeneca",
    "type": "workday",
    "ok": true,
-   "found": 741,
-   "matched": 4,
+   "found": 719,
+   "matched": 1,
    "error": ""
   },
   {
    "company": "GSK",
    "type": "workday",
    "ok": true,
-   "found": 623,
+   "found": 616,
    "matched": 0,
    "error": ""
   },
@@ -77,8 +77,8 @@
    "company": "Sanofi",
    "type": "workday",
    "ok": true,
-   "found": 682,
-   "matched": 6,
+   "found": 656,
+   "matched": 3,
    "error": ""
   },
   {
@@ -92,16 +92,16 @@
   {
    "company": "Regeneron",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 580,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Biogen",
    "type": "workday",
    "ok": true,
-   "found": 229,
+   "found": 223,
    "matched": 0,
    "error": ""
   },
@@ -109,7 +109,7 @@
    "company": "BeOne Medicines",
    "type": "workday",
    "ok": true,
-   "found": 272,
+   "found": 268,
    "matched": 0,
    "error": ""
   },
@@ -117,7 +117,7 @@
    "company": "BD",
    "type": "workday",
    "ok": true,
-   "found": 471,
+   "found": 435,
    "matched": 0,
    "error": ""
   },
@@ -125,7 +125,7 @@
    "company": "Thermo Fisher (Evidera, PPD)",
    "type": "workday",
    "ok": true,
-   "found": 729,
+   "found": 727,
    "matched": 0,
    "error": ""
   },
@@ -133,15 +133,15 @@
    "company": "IQVIA",
    "type": "workday",
    "ok": true,
-   "found": 883,
-   "matched": 2,
+   "found": 873,
+   "matched": 3,
    "error": ""
   },
   {
    "company": "Precision Medicine Group (Precision AQ)",
    "type": "greenhouse",
    "ok": true,
-   "found": 151,
+   "found": 144,
    "matched": 1,
    "error": ""
   },
@@ -159,7 +159,7 @@
    "ok": true,
    "found": 0,
    "matched": 0,
-   "error": "skipped today (runs on Tue, Fri)"
+   "error": ""
   }
  ]
 }
