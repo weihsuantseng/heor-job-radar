@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "jobs": [
   {
    "title": "Director, International Medical Affairs, Rheumatology",
@@ -406,7 +406,7 @@
    "region": "US",
    "id": "6c2b5610dec8",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "active": true
   },
   {
@@ -1720,23 +1720,6 @@
    "closed_on": "2026-10-20"
   },
   {
-   "title": "Statistics & Decision Sciences Summer Interns 2027",
-   "location": "4 Locations",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Statistics---Decision-Sciences-Summer-Interns-2027_R-103411",
-   "posted": "Posted 5 Days Ago",
-   "company": "Johnson & Johnson",
-   "source": "workday",
-   "feed": "Johnson & Johnson",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "2180a0380deb",
-   "first_seen": "2026-10-13",
-   "last_seen": "2026-10-18",
-   "active": false,
-   "closed_on": "2026-10-19"
-  },
-  {
    "title": "Immunology Medical Affairs Clinical Project Scientist Internship",
    "location": "Horsham, Pennsylvania, United States of America",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Immunology-Medical-Affairs-Clinical-Project-Scientist-Internship_R-102793",
@@ -2061,23 +2044,6 @@
    "closed_on": "2026-10-22"
   },
   {
-   "title": "Co-op, Data Science & AI Innovation",
-   "location": "Remote, USA",
-   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Data-Science---AI-Innovation_REQ24209",
-   "posted": "Posted 3 Days Ago",
-   "company": "Biogen",
-   "source": "workday",
-   "feed": "Biogen",
-   "kind": "intern",
-   "tier": "related",
-   "region": "US",
-   "id": "50dc8363a876",
-   "first_seen": "2026-09-25",
-   "last_seen": "2026-10-18",
-   "active": false,
-   "closed_on": "2026-10-19"
-  },
-  {
    "title": "2027 Future Talent Program - Biostatistics - Intern",
    "location": "2 Locations",
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Biostatistics---Intern_R416450",
@@ -2161,23 +2127,6 @@
    "last_seen": "2026-10-30",
    "active": false,
    "closed_on": "2026-10-31"
-  },
-  {
-   "title": "Undergrad intern - U.S. Value & Access (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-intern---US-Value---Access--Summer-2027-_R-253424",
-   "posted": "Posted 30+ Days Ago",
-   "company": "Amgen",
-   "source": "workday",
-   "feed": "Amgen",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "US",
-   "id": "be96cc30d843",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-10-18",
-   "active": false,
-   "closed_on": "2026-10-19"
   }
  ]
 }
