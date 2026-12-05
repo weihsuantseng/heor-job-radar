@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "jobs": [
   {
    "title": "Director, International Medical Affairs, Rheumatology",
@@ -406,7 +406,7 @@
    "region": "US",
    "id": "6c2b5610dec8",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "active": true
   },
   {
@@ -1703,23 +1703,6 @@
    "closed_on": "2026-11-04"
   },
   {
-   "title": "Oncology Medical Affairs Intern",
-   "location": "2 Locations",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Oncology-Medical-Affairs-Intern_R-104473",
-   "posted": "Posted 6 Days Ago",
-   "company": "Johnson & Johnson",
-   "source": "workday",
-   "feed": "Johnson & Johnson",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "eea928f74946",
-   "first_seen": "2026-10-13",
-   "last_seen": "2026-10-19",
-   "active": false,
-   "closed_on": "2026-10-20"
-  },
-  {
    "title": "Immunology Medical Affairs Clinical Project Scientist Internship",
    "location": "Horsham, Pennsylvania, United States of America",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Immunology-Medical-Affairs-Clinical-Project-Scientist-Internship_R-102793",
@@ -1991,23 +1974,6 @@
    "last_seen": "2026-10-02",
    "active": false,
    "closed_on": "2026-10-21"
-  },
-  {
-   "title": "Intern in Evidence Synthesis - Health Economics - hybrid from Athens or Lisbon (Application Deadline: October 16th)",
-   "location": "2 Locations",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Athens-Greece/Intern-in-Evidence-Synthesis---Health-Economics---Athens-or-Lisbon--hybrid-_R1526838",
-   "posted": "Posted 18 Days Ago",
-   "company": "IQVIA",
-   "source": "workday",
-   "feed": "IQVIA",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "?",
-   "id": "04f59b38da29",
-   "first_seen": "2026-09-30",
-   "last_seen": "2026-10-19",
-   "active": false,
-   "closed_on": "2026-10-20"
   },
   {
    "title": "2027 Future Talent Program - Value & Implementation - Outcomes Research Intern",
