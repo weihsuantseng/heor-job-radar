@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sources": [
   {
    "company": "Merck",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 570,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Pfizer",
    "type": "workday",
    "ok": true,
-   "found": 319,
-   "matched": 0,
+   "found": 321,
+   "matched": 1,
    "error": ""
   },
   {
    "company": "Johnson & Johnson",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 632,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Bristol Myers Squibb",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 586,
+   "matched": 1,
+   "error": ""
   },
   {
    "company": "Gilead",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 393,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Amgen",
@@ -52,34 +52,34 @@
   {
    "company": "Novartis",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 672,
+   "matched": 5,
+   "error": ""
   },
   {
    "company": "AstraZeneca",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 717,
+   "matched": 1,
+   "error": ""
   },
   {
    "company": "GSK",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 579,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Sanofi",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 667,
+   "matched": 5,
+   "error": ""
   },
   {
    "company": "Takeda",
@@ -87,7 +87,7 @@
    "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": "HTTPError: HTTP Error 422: "
   },
   {
    "company": "Regeneron",
@@ -100,58 +100,58 @@
   {
    "company": "Biogen",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 225,
+   "matched": 1,
+   "error": ""
   },
   {
    "company": "BeOne Medicines",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 254,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "BD",
    "type": "workday",
    "ok": true,
-   "found": 479,
+   "found": 476,
    "matched": 0,
    "error": ""
   },
   {
    "company": "Thermo Fisher (Evidera, PPD)",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 744,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "IQVIA",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 875,
+   "matched": 2,
+   "error": ""
   },
   {
    "company": "Precision Medicine Group (Precision AQ)",
    "type": "greenhouse",
    "ok": true,
-   "found": 135,
+   "found": 141,
    "matched": 1,
    "error": ""
   },
   {
    "company": "Google Jobs (US)",
    "type": "google_jobs",
-   "ok": false,
+   "ok": true,
    "found": 0,
    "matched": 0,
-   "error": "Timeout: Failed to perform, curl: (28) Operation timed out after 30000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for mo"
+   "error": "skipped today (runs on Mon, Wed, Fri)"
   },
   {
    "company": "Google Jobs (Taiwan)",
