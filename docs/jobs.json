@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "jobs": [
   {
    "title": "Health Economics and Outcomes Summer Intern",
@@ -257,7 +257,7 @@
    "title": "internship 6 months data science and AI content",
    "location": "Lyon",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "company": "Sanofi",
    "source": "workday",
    "feed": "Sanofi",
@@ -266,7 +266,7 @@
    "region": "?",
    "id": "7aef1c0c8673",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -318,6 +318,22 @@
    "active": true
   },
   {
+   "title": "Medical Affairs Intern",
+   "location": "Romania - Bucharest",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Romania---Bucharest/Medical-Affairs-Intern_R-265740",
+   "posted": "Posted 10 Days Ago",
+   "company": "AstraZeneca",
+   "source": "workday",
+   "feed": "AstraZeneca",
+   "kind": "intern",
+   "tier": "related",
+   "region": "?",
+   "id": "0382b06d035e",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
    "title": "Strategic Assistant, International Value & Access",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Strategic-Assistant--International-Value---Access_REQ-10094412-1",
@@ -361,22 +377,6 @@
    "tier": "heor",
    "region": "?",
    "id": "eac7d366f939",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-13",
-   "active": true
-  },
-  {
-   "title": "Medical Affairs Intern",
-   "location": "Romania - Bucharest",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Romania---Bucharest/Medical-Affairs-Intern_R-265740",
-   "posted": "Posted 9 Days Ago",
-   "company": "AstraZeneca",
-   "source": "workday",
-   "feed": "AstraZeneca",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "0382b06d035e",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-13",
    "active": true
@@ -467,7 +467,7 @@
    "title": "Market Access Intern – Health Economics & Policy Research",
    "location": "Amsterdam",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Market-Access-Intern---Health-Economics---Policy-Research_R2879927",
-   "posted": "Posted 18 Days Ago",
+   "posted": "Posted 19 Days Ago",
    "company": "Sanofi",
    "source": "workday",
    "feed": "Sanofi",
@@ -476,7 +476,7 @@
    "region": "?",
    "id": "28921b61e53c",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -533,7 +533,7 @@
    "title": "Medical Affairs Intern – Immunology",
    "location": "Amsterdam",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Medical-Affairs-Intern---Immunology_R2879529",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "company": "Sanofi",
    "source": "workday",
    "feed": "Sanofi",
@@ -542,39 +542,7 @@
    "region": "?",
    "id": "fabb34732d51",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-13",
-   "active": true
-  },
-  {
-   "title": "Medical Affairs Intern – Rare Hematology",
-   "location": "Amsterdam",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Medical-Affairs-Intern---Rare-Hematology_R2879357",
-   "posted": "Posted 10 Days Ago",
-   "company": "Sanofi",
-   "source": "workday",
-   "feed": "Sanofi",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "07b9535bd064",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13",
-   "active": true
-  },
-  {
-   "title": "Medical Affairs Intern – Neurology",
-   "location": "Østerbro",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2876443",
-   "posted": "Posted 12 Days Ago",
-   "company": "Sanofi",
-   "source": "workday",
-   "feed": "Sanofi",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "c5060ef5ee75",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -674,7 +642,7 @@
    "region": "US",
    "id": "6c2b5610dec8",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -894,6 +862,40 @@
    "last_seen": "2026-12-08",
    "active": false,
    "closed_on": "2026-12-10"
+  },
+  {
+   "title": "Medical Affairs Intern – Rare Hematology",
+   "location": "Amsterdam",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Medical-Affairs-Intern---Rare-Hematology_R2879357",
+   "posted": "Posted 10 Days Ago",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "related",
+   "region": "?",
+   "id": "07b9535bd064",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-13",
+   "active": false,
+   "closed_on": "2026-12-14"
+  },
+  {
+   "title": "Medical Affairs Intern – Neurology",
+   "location": "Østerbro",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2876443",
+   "posted": "Posted 12 Days Ago",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "related",
+   "region": "?",
+   "id": "c5060ef5ee75",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-13",
+   "active": false,
+   "closed_on": "2026-12-14"
   },
   {
    "title": "Vertex Summer Intern, Health Economics & Outcomes Research (10 weeks)",

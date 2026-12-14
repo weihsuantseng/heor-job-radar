@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": [
   {
    "company": "Merck",
@@ -20,10 +20,10 @@
   {
    "company": "Johnson & Johnson",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 643,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Bristol Myers Squibb",
@@ -52,16 +52,16 @@
   {
    "company": "Novartis",
    "type": "workday",
-   "ok": true,
-   "found": 668,
-   "matched": 5,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "AstraZeneca",
    "type": "workday",
    "ok": true,
-   "found": 713,
+   "found": 716,
    "matched": 1,
    "error": ""
   },
@@ -77,8 +77,8 @@
    "company": "Sanofi",
    "type": "workday",
    "ok": true,
-   "found": 654,
-   "matched": 5,
+   "found": 648,
+   "matched": 3,
    "error": ""
   },
   {
@@ -100,10 +100,10 @@
   {
    "company": "Biogen",
    "type": "workday",
-   "ok": true,
-   "found": 220,
-   "matched": 1,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "BeOne Medicines",
@@ -148,10 +148,10 @@
   {
    "company": "Google Jobs (US)",
    "type": "google_jobs",
-   "ok": true,
+   "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "skipped today (runs on Mon, Wed, Fri)"
+   "error": "Timeout: Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for mo"
   },
   {
    "company": "Google Jobs (Taiwan)",
