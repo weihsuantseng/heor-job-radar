@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "jobs": [
+  {
+   "title": "2027 Summer Intern Medical Evidence Generation Cambridge MA",
+   "location": "Cambridge, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-Medical-Evidence-Generation-Cambridge-MA_R2865199",
+   "posted": "Posted Today",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "heor",
+   "region": "US",
+   "id": "b4b20f55d010",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
   {
    "title": "internship 3 to 4 months data science and ai",
    "location": "Gentilly",
@@ -14,7 +30,7 @@
    "region": "?",
    "id": "1192d8172380",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -282,7 +298,7 @@
    "region": "?",
    "id": "7aef1c0c8673",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -298,7 +314,7 @@
    "region": "US",
    "id": "9b79925c2026",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -346,7 +362,7 @@
    "region": "?",
    "id": "7759460d09c4",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -362,7 +378,7 @@
    "region": "?",
    "id": "542ec84c59cd",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -378,7 +394,7 @@
    "region": "?",
    "id": "eac7d366f939",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -394,7 +410,7 @@
    "region": "?",
    "id": "0382b06d035e",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -410,7 +426,7 @@
    "region": "?",
    "id": "14910e9393ec",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -426,7 +442,7 @@
    "region": "?",
    "id": "6f07513e1a82",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -492,7 +508,7 @@
    "region": "?",
    "id": "28921b61e53c",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -558,7 +574,7 @@
    "region": "?",
    "id": "fabb34732d51",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -658,7 +674,7 @@
    "region": "US",
    "id": "6c2b5610dec8",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -2071,23 +2087,6 @@
    "closed_on": "2026-11-02"
   },
   {
-   "title": "2027 Future Talent Program - Biostatistics - Intern",
-   "location": "2 Locations",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Biostatistics---Intern_R416450",
-   "posted": "Posted 30+ Days Ago",
-   "company": "Merck",
-   "source": "workday",
-   "feed": "Merck",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "ddaa30d837a6",
-   "first_seen": "2026-09-24",
-   "last_seen": "2026-10-30",
-   "active": false,
-   "closed_on": "2026-10-31"
-  },
-  {
    "title": "2027 Future Talent Program - Global Medical Affairs - Intern",
    "location": "USA - Pennsylvania - North Wales (Upper Gwynedd)",
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Global-Medical-Affairs---Intern_R414453",
@@ -2103,57 +2102,6 @@
    "last_seen": "2026-11-18",
    "active": false,
    "closed_on": "2026-11-20"
-  },
-  {
-   "title": "2027 Future Talent Program - Biostatistics and Research and Decision Sciences - Health Economics & Data Science Intern",
-   "location": "2 Locations",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Biostatistics-and-Research-and-Decision-Sciences---Health-Economics---Data-Science-Intern_R413126",
-   "posted": "Posted 30+ Days Ago",
-   "company": "Merck",
-   "source": "workday",
-   "feed": "Merck",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "?",
-   "id": "88e978ac59cc",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-10-30",
-   "active": false,
-   "closed_on": "2026-10-31"
-  },
-  {
-   "title": "2027 Future Talent Program - Epidemiology and RWE Capabilities & Analytics - Intern",
-   "location": "4 Locations",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Epidemiology-and-RWE-Capabilities---Analytics---Intern_R413163",
-   "posted": "Posted 30+ Days Ago",
-   "company": "Merck",
-   "source": "workday",
-   "feed": "Merck",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "?",
-   "id": "e8144c696ce5",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-10-30",
-   "active": false,
-   "closed_on": "2026-10-31"
-  },
-  {
-   "title": "Intern - Research - Data Sciences - AI",
-   "location": "United States - California - Foster City",
-   "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Intern---Research---Data-Sciences_R0054572",
-   "posted": "Posted Yesterday",
-   "company": "Gilead",
-   "source": "workday",
-   "feed": "Gilead",
-   "kind": "intern",
-   "tier": "related",
-   "region": "US",
-   "id": "c2889e0312cd",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-10-30",
-   "active": false,
-   "closed_on": "2026-10-31"
   }
  ]
 }

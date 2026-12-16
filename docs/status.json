@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "sources": [
   {
    "company": "Merck",
@@ -53,7 +53,7 @@
    "company": "Novartis",
    "type": "workday",
    "ok": true,
-   "found": 666,
+   "found": 669,
    "matched": 5,
    "error": ""
   },
@@ -61,24 +61,24 @@
    "company": "AstraZeneca",
    "type": "workday",
    "ok": true,
-   "found": 718,
+   "found": 713,
    "matched": 1,
    "error": ""
   },
   {
    "company": "GSK",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 562,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "Sanofi",
    "type": "workday",
    "ok": true,
-   "found": 649,
-   "matched": 4,
+   "found": 656,
+   "matched": 5,
    "error": ""
   },
   {
@@ -101,17 +101,17 @@
    "company": "Biogen",
    "type": "workday",
    "ok": true,
-   "found": 223,
+   "found": 225,
    "matched": 1,
    "error": ""
   },
   {
    "company": "BeOne Medicines",
    "type": "workday",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 245,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": ""
   },
   {
    "company": "BD",
@@ -141,17 +141,17 @@
    "company": "Precision Medicine Group (Precision AQ)",
    "type": "greenhouse",
    "ok": true,
-   "found": 140,
+   "found": 138,
    "matched": 1,
    "error": ""
   },
   {
    "company": "Google Jobs (US)",
    "type": "google_jobs",
-   "ok": true,
+   "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "skipped today (runs on Mon, Wed, Fri)"
+   "error": "Timeout: Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for mo"
   },
   {
    "company": "Google Jobs (Taiwan)",
@@ -159,7 +159,7 @@
    "ok": true,
    "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "skipped today (runs on Tue, Fri)"
   }
  ]
 }
