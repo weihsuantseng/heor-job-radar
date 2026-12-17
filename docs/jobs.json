@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
+  {
+   "title": "internship 6 months biomarker data sciences ",
+   "location": "Vitry-sur-Seine",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Vitry-sur-Seine/internship-6-months-biomarker-data-sciences-_R2883538",
+   "posted": "Posted Today",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "related",
+   "region": "?",
+   "id": "514ab69e1ce4",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "title": "2027 Summer Intern Medical Evidence Generation Cambridge MA",
+   "location": "Cambridge, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-Medical-Evidence-Generation-Cambridge-MA_R2865199",
+   "posted": "Posted 2 Days Ago",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "heor",
+   "region": "US",
+   "id": "b4b20f55d010",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
   {
    "title": "2027 Future Talent Program - Global Medical Affairs - Intern",
    "location": "USA - Pennsylvania - North Wales (Upper Gwynedd)",
@@ -45,22 +77,6 @@
    "tier": "related",
    "region": "US",
    "id": "8f33307f30e2",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "title": "2027 Summer Intern Medical Evidence Generation Cambridge MA",
-   "location": "Cambridge, MA",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-Medical-Evidence-Generation-Cambridge-MA_R2865199",
-   "posted": "Posted Yesterday",
-   "company": "Sanofi",
-   "source": "workday",
-   "feed": "Sanofi",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "US",
-   "id": "b4b20f55d010",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "active": true
@@ -159,7 +175,7 @@
    "title": "internship 3 to 4 months data science and ai",
    "location": "Gentilly",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-3-to-4-months-data-science-and-ai_R2880666",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "company": "Sanofi",
    "source": "workday",
    "feed": "Sanofi",
@@ -168,7 +184,7 @@
    "region": "?",
    "id": "1192d8172380",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -298,6 +314,22 @@
    "active": true
   },
   {
+   "title": "Intern, Biostatistics",
+   "location": "Remote, USA",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Biostatistics_REQ24677",
+   "posted": "Posted 6 Days Ago",
+   "company": "Biogen",
+   "source": "workday",
+   "feed": "Biogen",
+   "kind": "intern",
+   "tier": "related",
+   "region": "US",
+   "id": "9b79925c2026",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "title": "Senior Manager, Internal Medicine Real-World Evidence Scientist / Epidemiologist",
    "location": "26 Locations",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Internal-Medicine-Real-World-Evidence-Scientist---Epidemiologist_4969222",
@@ -330,42 +362,10 @@
    "active": true
   },
   {
-   "title": "internship 6 months data science and AI content",
-   "location": "Lyon",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600",
-   "posted": "Posted 7 Days Ago",
-   "company": "Sanofi",
-   "source": "workday",
-   "feed": "Sanofi",
-   "kind": "intern",
-   "tier": "related",
-   "region": "?",
-   "id": "7aef1c0c8673",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "title": "Intern, Biostatistics",
-   "location": "Remote, USA",
-   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Biostatistics_REQ24677",
-   "posted": "Posted 5 Days Ago",
-   "company": "Biogen",
-   "source": "workday",
-   "feed": "Biogen",
-   "kind": "intern",
-   "tier": "related",
-   "region": "US",
-   "id": "9b79925c2026",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "title": "Strategic Assistant, International Value & Access",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Strategic-Assistant--International-Value---Access_REQ-10094412-1",
-   "posted": "Posted 12 Days Ago",
+   "posted": "Posted 13 Days Ago",
    "company": "Novartis",
    "source": "workday",
    "feed": "Novartis",
@@ -374,14 +374,14 @@
    "region": "?",
    "id": "7759460d09c4",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
    "title": "Director, International Medical Affairs, Cell Therapy",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Director--International-Medical-Affairs--Cell-Therapy_REQ-10093547-1",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "company": "Novartis",
    "source": "workday",
    "feed": "Novartis",
@@ -390,14 +390,14 @@
    "region": "?",
    "id": "542ec84c59cd",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
    "title": "Associate Director, International Value & Access, Oncology",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Associate-Director--International-Value---Access--Oncology_REQ-10094302-1",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "company": "Novartis",
    "source": "workday",
    "feed": "Novartis",
@@ -406,14 +406,14 @@
    "region": "?",
    "id": "eac7d366f939",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
    "title": "Medical Affairs Intern",
    "location": "Romania - Bucharest",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Romania---Bucharest/Medical-Affairs-Intern_R-265740",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "company": "AstraZeneca",
    "source": "workday",
    "feed": "AstraZeneca",
@@ -422,14 +422,14 @@
    "region": "?",
    "id": "0382b06d035e",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
    "title": "Director, International Medical Affairs, Rheumatology",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Director--International-Medical-Affairs--Rheumatology_REQ-10092976-1",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "company": "Novartis",
    "source": "workday",
    "feed": "Novartis",
@@ -438,14 +438,14 @@
    "region": "?",
    "id": "14910e9393ec",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
    "title": "Director, International Medical Affairs, Dermatology",
    "location": "Basel (City)",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Basel-City/Director--International-Medical-Affairs--Dermatology_REQ-10092974-1",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "company": "Novartis",
    "source": "workday",
    "feed": "Novartis",
@@ -454,7 +454,7 @@
    "region": "?",
    "id": "6f07513e1a82",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -526,6 +526,22 @@
    "active": true
   },
   {
+   "title": "Market Access Intern – Health Economics & Policy Research",
+   "location": "Amsterdam",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Market-Access-Intern---Health-Economics---Policy-Research_R2879927",
+   "posted": "Posted 23 Days Ago",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "heor",
+   "region": "?",
+   "id": "28921b61e53c",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "title": "Grad Intern - siRNA Stability and Data Science (Summer 2027)",
    "location": "US - California - Thousand Oaks",
    "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404",
@@ -537,22 +553,6 @@
    "tier": "related",
    "region": "US",
    "id": "a56abbe89a51",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "title": "Market Access Intern – Health Economics & Policy Research",
-   "location": "Amsterdam",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Market-Access-Intern---Health-Economics---Policy-Research_R2879927",
-   "posted": "Posted 22 Days Ago",
-   "company": "Sanofi",
-   "source": "workday",
-   "feed": "Sanofi",
-   "kind": "intern",
-   "tier": "heor",
-   "region": "?",
-   "id": "28921b61e53c",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-16",
    "active": true
@@ -577,7 +577,7 @@
    "title": "Medical Affairs Intern – Immunology",
    "location": "Amsterdam",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Medical-Affairs-Intern---Immunology_R2879529",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "company": "Sanofi",
    "source": "workday",
    "feed": "Sanofi",
@@ -586,7 +586,7 @@
    "region": "?",
    "id": "fabb34732d51",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -740,7 +740,7 @@
    "region": "US",
    "id": "6c2b5610dec8",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -875,6 +875,23 @@
    "last_seen": "2026-12-11",
    "active": false,
    "closed_on": "2026-12-16"
+  },
+  {
+   "title": "internship 6 months data science and AI content",
+   "location": "Lyon",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600",
+   "posted": "Posted 7 Days Ago",
+   "company": "Sanofi",
+   "source": "workday",
+   "feed": "Sanofi",
+   "kind": "intern",
+   "tier": "related",
+   "region": "?",
+   "id": "7aef1c0c8673",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-16",
+   "active": false,
+   "closed_on": "2026-12-17"
   },
   {
    "title": "HEOR Consulting Intern — Virtual 10-Week Summer",
