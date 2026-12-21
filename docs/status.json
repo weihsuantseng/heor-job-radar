@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": [
   {
    "company": "Merck",
@@ -76,10 +76,10 @@
   {
    "company": "Sanofi",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 652,
+   "matched": 6,
+   "error": ""
   },
   {
    "company": "Takeda",
@@ -87,7 +87,7 @@
    "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": "HTTPError: HTTP Error 422: "
   },
   {
    "company": "Regeneron",
@@ -100,10 +100,10 @@
   {
    "company": "Biogen",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 208,
+   "matched": 1,
+   "error": ""
   },
   {
    "company": "BeOne Medicines",
@@ -141,7 +141,7 @@
    "company": "Precision Medicine Group (Precision AQ)",
    "type": "greenhouse",
    "ok": true,
-   "found": 137,
+   "found": 138,
    "matched": 1,
    "error": ""
   },
@@ -149,9 +149,9 @@
    "company": "Google Jobs (US)",
    "type": "google_jobs",
    "ok": true,
-   "found": 0,
-   "matched": 0,
-   "error": "skipped today (runs on Mon, Wed, Fri)"
+   "found": 21,
+   "matched": 14,
+   "error": ""
   },
   {
    "company": "Google Jobs (Taiwan)",
