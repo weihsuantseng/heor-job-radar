@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sources": [
   {
    "company": "Merck",
@@ -12,34 +12,34 @@
   {
    "company": "Pfizer",
    "type": "workday",
-   "ok": true,
-   "found": 315,
-   "matched": 1,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Johnson & Johnson",
    "type": "workday",
-   "ok": true,
-   "found": 651,
+   "ok": false,
+   "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Bristol Myers Squibb",
    "type": "workday",
-   "ok": true,
-   "found": 583,
-   "matched": 1,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Gilead",
    "type": "workday",
-   "ok": true,
-   "found": 478,
+   "ok": false,
+   "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Amgen",
@@ -87,15 +87,15 @@
    "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "error": "HTTPError: HTTP Error 422: "
   },
   {
    "company": "Regeneron",
    "type": "workday",
-   "ok": true,
-   "found": 593,
+   "ok": false,
+   "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Biogen",
@@ -116,10 +116,10 @@
   {
    "company": "BD",
    "type": "workday",
-   "ok": true,
-   "found": 465,
+   "ok": false,
+   "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Thermo Fisher (Evidera, PPD)",
@@ -132,10 +132,10 @@
   {
    "company": "IQVIA",
    "type": "workday",
-   "ok": true,
-   "found": 886,
-   "matched": 2,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: "
   },
   {
    "company": "Precision Medicine Group (Precision AQ)",
@@ -149,9 +149,9 @@
    "company": "Google Jobs (US)",
    "type": "google_jobs",
    "ok": true,
-   "found": 21,
-   "matched": 13,
-   "error": ""
+   "found": 0,
+   "matched": 0,
+   "error": "skipped today (runs on Mon, Wed, Fri)"
   },
   {
    "company": "Google Jobs (Taiwan)",
