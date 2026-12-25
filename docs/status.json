@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": [
   {
    "company": "Merck",
@@ -52,18 +52,18 @@
   {
    "company": "Novartis",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 672,
+   "matched": 4,
+   "error": ""
   },
   {
    "company": "AstraZeneca",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 737,
+   "matched": 2,
+   "error": ""
   },
   {
    "company": "GSK",
@@ -76,10 +76,10 @@
   {
    "company": "Sanofi",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 610,
+   "matched": 5,
+   "error": ""
   },
   {
    "company": "Takeda",
@@ -100,10 +100,10 @@
   {
    "company": "Biogen",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 204,
+   "matched": 2,
+   "error": ""
   },
   {
    "company": "BeOne Medicines",
@@ -149,17 +149,17 @@
    "company": "Google Jobs (US)",
    "type": "google_jobs",
    "ok": true,
-   "found": 0,
-   "matched": 0,
-   "error": "skipped today (runs on Mon, Wed, Fri)"
+   "found": 22,
+   "matched": 14,
+   "error": ""
   },
   {
    "company": "Google Jobs (Taiwan)",
    "type": "google_jobs",
    "ok": true,
-   "found": 0,
-   "matched": 0,
-   "error": "skipped today (runs on Tue, Fri)"
+   "found": 1,
+   "matched": 1,
+   "error": ""
   }
  ]
 }
