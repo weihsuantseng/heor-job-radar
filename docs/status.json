@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources": [
   {
    "company": "Merck",
@@ -52,18 +52,18 @@
   {
    "company": "Novartis",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 671,
+   "matched": 4,
+   "error": ""
   },
   {
    "company": "AstraZeneca",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 733,
+   "matched": 2,
+   "error": ""
   },
   {
    "company": "GSK",
@@ -76,10 +76,10 @@
   {
    "company": "Sanofi",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 609,
+   "matched": 5,
+   "error": ""
   },
   {
    "company": "Takeda",
@@ -100,10 +100,10 @@
   {
    "company": "Biogen",
    "type": "workday",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 429: "
+   "ok": true,
+   "found": 204,
+   "matched": 2,
+   "error": ""
   },
   {
    "company": "BeOne Medicines",
